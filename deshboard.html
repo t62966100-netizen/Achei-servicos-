@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcheiServiço - Painel do Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Achei<span>Serviço</span></h1>
+        </div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="profissionais.html" class="nav-link">Profissionais</a>
+            <span class="nav-link" onclick="logout()">Sair</span>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <div class="dashboard-header">
+            <h2>Painel do Profissional</h2>
+            <button class="btn-edit" onclick="showEditProfile()">Editar perfil</button>
+        </div>
+
+        <!-- Abas -->
+        <div class="dashboard-tabs">
+            <button class="tab-btn active" onclick="showTab('profile')">Meu Perfil</button>
+            <button class="tab-btn" onclick="showTab('requests')">Solicitações</button>
+            <button class="tab-btn" onclick="showTab('reviews')">Avaliações</button>
+        </div>
+
+        <!-- Conteúdo das abas -->
+        <div id="profileTab" class="tab-content active">
+            <!-- Formulário de edição -->
+        </div>
+
+        <div id="requestsTab" class="tab-content">
+            <!-- Lista de solicitações -->
+        </div>
+
+        <div id="reviewsTab" class="tab-content">
+            <!-- Avaliações recebidas -->
+        </div>
+    </main>
+
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

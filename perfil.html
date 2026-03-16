@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcheiServiço - Perfil do Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Achei<span>Serviço</span></h1>
+        </div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="profissionais.html" class="nav-link">Profissionais</a>
+            <a href="dashboard.html" class="nav-link">Meu Painel</a>
+        </nav>
+    </header>
+
+    <main class="profile-page" id="profilePage">
+        <!-- Perfil carregado via JS -->
+    </main>
+
+    <!-- Modal de Avaliação -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Avaliar profissional</h3>
+            
+            <div class="rating-stars">
+                <i class="far fa-star" data-rating="1"></i>
+                <i class="far fa-star" data-rating="2"></i>
+                <i class="far fa-star" data-rating="3"></i>
+                <i class="far fa-star" data-rating="4"></i>
+                <i class="far fa-star" data-rating="5"></i>
+            </div>
+            
+            <textarea id="reviewComment" placeholder="Escreva seu comentário..."></textarea>
+            
+            <button class="btn-submit" onclick="submitReview()">Enviar avaliação</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <!-- mesmo footer -->
+    </footer>
+
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

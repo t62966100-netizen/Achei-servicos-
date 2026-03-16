@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcheiServiço - Profissionais</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header class="header">
+        <div class="logo">
+            <h1>Achei<span>Serviço</span></h1>
+        </div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="profissionais.html" class="nav-link active">Profissionais</a>
+            <a href="dashboard.html" class="nav-link">Meu Painel</a>
+        </nav>
+    </header>
+
+    <main class="professionals-page">
+        <!-- Filtros -->
+        <div class="filters-section">
+            <h2>Encontrar profissionais</h2>
+            
+            <div class="search-filters">
+                <div class="filter-group">
+                    <input type="text" id="searchProfessional" placeholder="Buscar por nome ou serviço...">
+                </div>
+                
+                <div class="filter-group">
+                    <select id="categoryFilter">
+                        <option value="">Todas as categorias</option>
+                        <!-- Categorias carregadas via JS -->
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <input type="text" id="neighborhoodFilter" placeholder="Filtrar por bairro">
+                </div>
+                
+                <button class="btn-filter" onclick="applyFilters()">Aplicar filtros</button>
+            </div>
+        </div>
+
+        <!-- Lista de Profissionais -->
+        <div class="professionals-list" id="professionalsList">
+            <!-- Cards serão carregados via JS -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <!-- mesmo footer do index -->
+    </footer>
+
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
